@@ -1,0 +1,2 @@
+# gembot
+gemini bot
